@@ -1,0 +1,4 @@
+sample_name	run_accession	layout	organism	tissue	condition	replicate	developmental_stage
+Leaf_Ctrl_rep1	SRR1234567	PAIRED	Example species	leaf	control	rep1	adult
+Leaf_Heat_rep1	SRR1234568	PAIRED	Example species	leaf	heat	rep1	adult
+Root_Ctrl_rep1	SRR1234569	SINGLE	Example species	root	control	rep1	adult

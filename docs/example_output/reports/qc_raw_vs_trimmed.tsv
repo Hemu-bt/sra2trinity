@@ -1,0 +1,6 @@
+Sample	Read	raw_total_sequences	raw_sequence_length	raw_pct_GC	raw_max_adapter_pct	raw_overrepresented_seqs	raw_per_base_quality	raw_adapter_content	raw_gc_content	raw_length_distribution	raw_overrepresented	raw_n_WARN	raw_n_FAIL	trimmed_total_sequences	trimmed_sequence_length	trimmed_pct_GC	trimmed_max_adapter_pct	trimmed_overrepresented_seqs	trimmed_per_base_quality	trimmed_adapter_content	trimmed_gc_content	trimmed_length_distribution	trimmed_overrepresented	trimmed_n_WARN	trimmed_n_FAIL
+Leaf_ctrl_1	R1	20000	100	48	12.725	0	FAIL	FAIL	PASS	PASS	PASS	0	2	17864	36-100	48	0.0	0	FAIL	PASS	PASS	WARN	PASS	1	1
+Leaf_ctrl_1	R2	20000	100	48	12.74	0	FAIL	FAIL	PASS	PASS	PASS	0	2	17864	36-100	48	0.0	0	FAIL	PASS	PASS	WARN	PASS	1	1
+Leaf_heat_1	R1	20000	100	48	12.705	0	FAIL	FAIL	PASS	PASS	PASS	0	2	17792	36-100	48	0.0	0	FAIL	PASS	PASS	WARN	PASS	1	1
+Leaf_heat_1	R2	20000	100	48	12.835	0	FAIL	FAIL	PASS	PASS	PASS	0	2	17792	36-100	48	0.0	0	FAIL	PASS	PASS	WARN	PASS	1	1
+Root_ctrl_1	SE	20000	100	48	8.72	0	FAIL	WARN	PASS	PASS	PASS	1	1	18829	36-100	48	0.664	0	FAIL	PASS	PASS	WARN	PASS	1	1

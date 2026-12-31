@@ -1,0 +1,4 @@
+Run	Sample_name	Metadata_source	LibraryLayout	Platform	Model	LibraryStrategy	LibrarySource	LibrarySelection	LibraryName	spots	bases	avgLength	size_MB	Experiment	SRAStudy	BioProject	BioSample	Sample	SampleName	ScientificName	TaxID	Organism_user	Tissue_user	Condition_user	Replicate_user	Layout_user
+SRR9000001	Leaf_ctrl_1	none																					leaf	control	rep1	PAIRED
+SRR9000002	Leaf_heat_1	none																					leaf	heat	rep1	PAIRED
+SRR9000003	Root_ctrl_1	none																					root	control	rep1	SINGLE

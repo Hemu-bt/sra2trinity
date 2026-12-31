@@ -1,0 +1,141 @@
+Sample	Stage	File	Module	Status
+Leaf_ctrl_1	raw	Leaf_ctrl_1_R1.fastq.gz	Basic Statistics	PASS
+Leaf_ctrl_1	raw	Leaf_ctrl_1_R1.fastq.gz	Per base sequence quality	FAIL
+Leaf_ctrl_1	raw	Leaf_ctrl_1_R1.fastq.gz	Per sequence quality scores	PASS
+Leaf_ctrl_1	raw	Leaf_ctrl_1_R1.fastq.gz	Per base sequence content	PASS
+Leaf_ctrl_1	raw	Leaf_ctrl_1_R1.fastq.gz	Per sequence GC content	PASS
+Leaf_ctrl_1	raw	Leaf_ctrl_1_R1.fastq.gz	Per base N content	PASS
+Leaf_ctrl_1	raw	Leaf_ctrl_1_R1.fastq.gz	Sequence Length Distribution	PASS
+Leaf_ctrl_1	raw	Leaf_ctrl_1_R1.fastq.gz	Sequence Duplication Levels	PASS
+Leaf_ctrl_1	raw	Leaf_ctrl_1_R1.fastq.gz	Overrepresented sequences	PASS
+Leaf_ctrl_1	raw	Leaf_ctrl_1_R1.fastq.gz	Adapter Content	FAIL
+Leaf_ctrl_1	raw	Leaf_ctrl_1_R2.fastq.gz	Basic Statistics	PASS
+Leaf_ctrl_1	raw	Leaf_ctrl_1_R2.fastq.gz	Per base sequence quality	FAIL
+Leaf_ctrl_1	raw	Leaf_ctrl_1_R2.fastq.gz	Per sequence quality scores	PASS
+Leaf_ctrl_1	raw	Leaf_ctrl_1_R2.fastq.gz	Per base sequence content	PASS
+Leaf_ctrl_1	raw	Leaf_ctrl_1_R2.fastq.gz	Per sequence GC content	PASS
+Leaf_ctrl_1	raw	Leaf_ctrl_1_R2.fastq.gz	Per base N content	PASS
+Leaf_ctrl_1	raw	Leaf_ctrl_1_R2.fastq.gz	Sequence Length Distribution	PASS
+Leaf_ctrl_1	raw	Leaf_ctrl_1_R2.fastq.gz	Sequence Duplication Levels	PASS
+Leaf_ctrl_1	raw	Leaf_ctrl_1_R2.fastq.gz	Overrepresented sequences	PASS
+Leaf_ctrl_1	raw	Leaf_ctrl_1_R2.fastq.gz	Adapter Content	FAIL
+Leaf_ctrl_1	trimmed	Leaf_ctrl_1_R1.paired.fastq.gz	Basic Statistics	PASS
+Leaf_ctrl_1	trimmed	Leaf_ctrl_1_R1.paired.fastq.gz	Per base sequence quality	FAIL
+Leaf_ctrl_1	trimmed	Leaf_ctrl_1_R1.paired.fastq.gz	Per sequence quality scores	PASS
+Leaf_ctrl_1	trimmed	Leaf_ctrl_1_R1.paired.fastq.gz	Per base sequence content	PASS
+Leaf_ctrl_1	trimmed	Leaf_ctrl_1_R1.paired.fastq.gz	Per sequence GC content	PASS
+Leaf_ctrl_1	trimmed	Leaf_ctrl_1_R1.paired.fastq.gz	Per base N content	PASS
+Leaf_ctrl_1	trimmed	Leaf_ctrl_1_R1.paired.fastq.gz	Sequence Length Distribution	WARN
+Leaf_ctrl_1	trimmed	Leaf_ctrl_1_R1.paired.fastq.gz	Sequence Duplication Levels	PASS
+Leaf_ctrl_1	trimmed	Leaf_ctrl_1_R1.paired.fastq.gz	Overrepresented sequences	PASS
+Leaf_ctrl_1	trimmed	Leaf_ctrl_1_R1.paired.fastq.gz	Adapter Content	PASS
+Leaf_ctrl_1	trimmed	Leaf_ctrl_1_R2.paired.fastq.gz	Basic Statistics	PASS
+Leaf_ctrl_1	trimmed	Leaf_ctrl_1_R2.paired.fastq.gz	Per base sequence quality	FAIL
+Leaf_ctrl_1	trimmed	Leaf_ctrl_1_R2.paired.fastq.gz	Per sequence quality scores	PASS
+Leaf_ctrl_1	trimmed	Leaf_ctrl_1_R2.paired.fastq.gz	Per base sequence content	PASS
+Leaf_ctrl_1	trimmed	Leaf_ctrl_1_R2.paired.fastq.gz	Per sequence GC content	PASS
+Leaf_ctrl_1	trimmed	Leaf_ctrl_1_R2.paired.fastq.gz	Per base N content	PASS
+Leaf_ctrl_1	trimmed	Leaf_ctrl_1_R2.paired.fastq.gz	Sequence Length Distribution	WARN
+Leaf_ctrl_1	trimmed	Leaf_ctrl_1_R2.paired.fastq.gz	Sequence Duplication Levels	PASS
+Leaf_ctrl_1	trimmed	Leaf_ctrl_1_R2.paired.fastq.gz	Overrepresented sequences	PASS
+Leaf_ctrl_1	trimmed	Leaf_ctrl_1_R2.paired.fastq.gz	Adapter Content	PASS
+Leaf_ctrl_1	trimmed	Leaf_ctrl_1_R1.unpaired.fastq.gz	Basic Statistics	PASS
+Leaf_ctrl_1	trimmed	Leaf_ctrl_1_R1.unpaired.fastq.gz	Per base sequence quality	FAIL
+Leaf_ctrl_1	trimmed	Leaf_ctrl_1_R1.unpaired.fastq.gz	Per sequence quality scores	PASS
+Leaf_ctrl_1	trimmed	Leaf_ctrl_1_R1.unpaired.fastq.gz	Per base sequence content	PASS
+Leaf_ctrl_1	trimmed	Leaf_ctrl_1_R1.unpaired.fastq.gz	Per sequence GC content	WARN
+Leaf_ctrl_1	trimmed	Leaf_ctrl_1_R1.unpaired.fastq.gz	Per base N content	PASS
+Leaf_ctrl_1	trimmed	Leaf_ctrl_1_R1.unpaired.fastq.gz	Sequence Length Distribution	WARN
+Leaf_ctrl_1	trimmed	Leaf_ctrl_1_R1.unpaired.fastq.gz	Sequence Duplication Levels	PASS
+Leaf_ctrl_1	trimmed	Leaf_ctrl_1_R1.unpaired.fastq.gz	Overrepresented sequences	WARN
+Leaf_ctrl_1	trimmed	Leaf_ctrl_1_R1.unpaired.fastq.gz	Adapter Content	PASS
+Leaf_ctrl_1	trimmed	Leaf_ctrl_1_R2.unpaired.fastq.gz	Basic Statistics	PASS
+Leaf_ctrl_1	trimmed	Leaf_ctrl_1_R2.unpaired.fastq.gz	Per base sequence quality	FAIL
+Leaf_ctrl_1	trimmed	Leaf_ctrl_1_R2.unpaired.fastq.gz	Per sequence quality scores	PASS
+Leaf_ctrl_1	trimmed	Leaf_ctrl_1_R2.unpaired.fastq.gz	Per base sequence content	PASS
+Leaf_ctrl_1	trimmed	Leaf_ctrl_1_R2.unpaired.fastq.gz	Per sequence GC content	WARN
+Leaf_ctrl_1	trimmed	Leaf_ctrl_1_R2.unpaired.fastq.gz	Per base N content	PASS
+Leaf_ctrl_1	trimmed	Leaf_ctrl_1_R2.unpaired.fastq.gz	Sequence Length Distribution	WARN
+Leaf_ctrl_1	trimmed	Leaf_ctrl_1_R2.unpaired.fastq.gz	Sequence Duplication Levels	PASS
+Leaf_ctrl_1	trimmed	Leaf_ctrl_1_R2.unpaired.fastq.gz	Overrepresented sequences	WARN
+Leaf_ctrl_1	trimmed	Leaf_ctrl_1_R2.unpaired.fastq.gz	Adapter Content	PASS
+Leaf_heat_1	raw	Leaf_heat_1_R1.fastq.gz	Basic Statistics	PASS
+Leaf_heat_1	raw	Leaf_heat_1_R1.fastq.gz	Per base sequence quality	FAIL
+Leaf_heat_1	raw	Leaf_heat_1_R1.fastq.gz	Per sequence quality scores	PASS
+Leaf_heat_1	raw	Leaf_heat_1_R1.fastq.gz	Per base sequence content	PASS
+Leaf_heat_1	raw	Leaf_heat_1_R1.fastq.gz	Per sequence GC content	PASS
+Leaf_heat_1	raw	Leaf_heat_1_R1.fastq.gz	Per base N content	PASS
+Leaf_heat_1	raw	Leaf_heat_1_R1.fastq.gz	Sequence Length Distribution	PASS
+Leaf_heat_1	raw	Leaf_heat_1_R1.fastq.gz	Sequence Duplication Levels	PASS
+Leaf_heat_1	raw	Leaf_heat_1_R1.fastq.gz	Overrepresented sequences	PASS
+Leaf_heat_1	raw	Leaf_heat_1_R1.fastq.gz	Adapter Content	FAIL
+Leaf_heat_1	raw	Leaf_heat_1_R2.fastq.gz	Basic Statistics	PASS
+Leaf_heat_1	raw	Leaf_heat_1_R2.fastq.gz	Per base sequence quality	FAIL
+Leaf_heat_1	raw	Leaf_heat_1_R2.fastq.gz	Per sequence quality scores	PASS
+Leaf_heat_1	raw	Leaf_heat_1_R2.fastq.gz	Per base sequence content	PASS
+Leaf_heat_1	raw	Leaf_heat_1_R2.fastq.gz	Per sequence GC content	PASS
+Leaf_heat_1	raw	Leaf_heat_1_R2.fastq.gz	Per base N content	PASS
+Leaf_heat_1	raw	Leaf_heat_1_R2.fastq.gz	Sequence Length Distribution	PASS
+Leaf_heat_1	raw	Leaf_heat_1_R2.fastq.gz	Sequence Duplication Levels	PASS
+Leaf_heat_1	raw	Leaf_heat_1_R2.fastq.gz	Overrepresented sequences	PASS
+Leaf_heat_1	raw	Leaf_heat_1_R2.fastq.gz	Adapter Content	FAIL
+Leaf_heat_1	trimmed	Leaf_heat_1_R1.paired.fastq.gz	Basic Statistics	PASS
+Leaf_heat_1	trimmed	Leaf_heat_1_R1.paired.fastq.gz	Per base sequence quality	FAIL
+Leaf_heat_1	trimmed	Leaf_heat_1_R1.paired.fastq.gz	Per sequence quality scores	PASS
+Leaf_heat_1	trimmed	Leaf_heat_1_R1.paired.fastq.gz	Per base sequence content	PASS
+Leaf_heat_1	trimmed	Leaf_heat_1_R1.paired.fastq.gz	Per sequence GC content	PASS
+Leaf_heat_1	trimmed	Leaf_heat_1_R1.paired.fastq.gz	Per base N content	PASS
+Leaf_heat_1	trimmed	Leaf_heat_1_R1.paired.fastq.gz	Sequence Length Distribution	WARN
+Leaf_heat_1	trimmed	Leaf_heat_1_R1.paired.fastq.gz	Sequence Duplication Levels	PASS
+Leaf_heat_1	trimmed	Leaf_heat_1_R1.paired.fastq.gz	Overrepresented sequences	PASS
+Leaf_heat_1	trimmed	Leaf_heat_1_R1.paired.fastq.gz	Adapter Content	PASS
+Leaf_heat_1	trimmed	Leaf_heat_1_R2.paired.fastq.gz	Basic Statistics	PASS
+Leaf_heat_1	trimmed	Leaf_heat_1_R2.paired.fastq.gz	Per base sequence quality	FAIL
+Leaf_heat_1	trimmed	Leaf_heat_1_R2.paired.fastq.gz	Per sequence quality scores	PASS
+Leaf_heat_1	trimmed	Leaf_heat_1_R2.paired.fastq.gz	Per base sequence content	PASS
+Leaf_heat_1	trimmed	Leaf_heat_1_R2.paired.fastq.gz	Per sequence GC content	PASS
+Leaf_heat_1	trimmed	Leaf_heat_1_R2.paired.fastq.gz	Per base N content	PASS
+Leaf_heat_1	trimmed	Leaf_heat_1_R2.paired.fastq.gz	Sequence Length Distribution	WARN
+Leaf_heat_1	trimmed	Leaf_heat_1_R2.paired.fastq.gz	Sequence Duplication Levels	PASS
+Leaf_heat_1	trimmed	Leaf_heat_1_R2.paired.fastq.gz	Overrepresented sequences	PASS
+Leaf_heat_1	trimmed	Leaf_heat_1_R2.paired.fastq.gz	Adapter Content	PASS
+Leaf_heat_1	trimmed	Leaf_heat_1_R1.unpaired.fastq.gz	Basic Statistics	PASS
+Leaf_heat_1	trimmed	Leaf_heat_1_R1.unpaired.fastq.gz	Per base sequence quality	FAIL
+Leaf_heat_1	trimmed	Leaf_heat_1_R1.unpaired.fastq.gz	Per sequence quality scores	PASS
+Leaf_heat_1	trimmed	Leaf_heat_1_R1.unpaired.fastq.gz	Per base sequence content	PASS
+Leaf_heat_1	trimmed	Leaf_heat_1_R1.unpaired.fastq.gz	Per sequence GC content	WARN
+Leaf_heat_1	trimmed	Leaf_heat_1_R1.unpaired.fastq.gz	Per base N content	PASS
+Leaf_heat_1	trimmed	Leaf_heat_1_R1.unpaired.fastq.gz	Sequence Length Distribution	WARN
+Leaf_heat_1	trimmed	Leaf_heat_1_R1.unpaired.fastq.gz	Sequence Duplication Levels	PASS
+Leaf_heat_1	trimmed	Leaf_heat_1_R1.unpaired.fastq.gz	Overrepresented sequences	WARN
+Leaf_heat_1	trimmed	Leaf_heat_1_R1.unpaired.fastq.gz	Adapter Content	PASS
+Leaf_heat_1	trimmed	Leaf_heat_1_R2.unpaired.fastq.gz	Basic Statistics	PASS
+Leaf_heat_1	trimmed	Leaf_heat_1_R2.unpaired.fastq.gz	Per base sequence quality	FAIL
+Leaf_heat_1	trimmed	Leaf_heat_1_R2.unpaired.fastq.gz	Per sequence quality scores	PASS
+Leaf_heat_1	trimmed	Leaf_heat_1_R2.unpaired.fastq.gz	Per base sequence content	PASS
+Leaf_heat_1	trimmed	Leaf_heat_1_R2.unpaired.fastq.gz	Per sequence GC content	WARN
+Leaf_heat_1	trimmed	Leaf_heat_1_R2.unpaired.fastq.gz	Per base N content	PASS
+Leaf_heat_1	trimmed	Leaf_heat_1_R2.unpaired.fastq.gz	Sequence Length Distribution	WARN
+Leaf_heat_1	trimmed	Leaf_heat_1_R2.unpaired.fastq.gz	Sequence Duplication Levels	PASS
+Leaf_heat_1	trimmed	Leaf_heat_1_R2.unpaired.fastq.gz	Overrepresented sequences	WARN
+Leaf_heat_1	trimmed	Leaf_heat_1_R2.unpaired.fastq.gz	Adapter Content	PASS
+Root_ctrl_1	raw	Root_ctrl_1_SE.fastq.gz	Basic Statistics	PASS
+Root_ctrl_1	raw	Root_ctrl_1_SE.fastq.gz	Per base sequence quality	FAIL
+Root_ctrl_1	raw	Root_ctrl_1_SE.fastq.gz	Per sequence quality scores	PASS
+Root_ctrl_1	raw	Root_ctrl_1_SE.fastq.gz	Per base sequence content	PASS
+Root_ctrl_1	raw	Root_ctrl_1_SE.fastq.gz	Per sequence GC content	PASS
+Root_ctrl_1	raw	Root_ctrl_1_SE.fastq.gz	Per base N content	PASS
+Root_ctrl_1	raw	Root_ctrl_1_SE.fastq.gz	Sequence Length Distribution	PASS
+Root_ctrl_1	raw	Root_ctrl_1_SE.fastq.gz	Sequence Duplication Levels	PASS
+Root_ctrl_1	raw	Root_ctrl_1_SE.fastq.gz	Overrepresented sequences	PASS
+Root_ctrl_1	raw	Root_ctrl_1_SE.fastq.gz	Adapter Content	WARN
+Root_ctrl_1	trimmed	Root_ctrl_1_SE.trimmed.fastq.gz	Basic Statistics	PASS
+Root_ctrl_1	trimmed	Root_ctrl_1_SE.trimmed.fastq.gz	Per base sequence quality	FAIL
+Root_ctrl_1	trimmed	Root_ctrl_1_SE.trimmed.fastq.gz	Per sequence quality scores	PASS
+Root_ctrl_1	trimmed	Root_ctrl_1_SE.trimmed.fastq.gz	Per base sequence content	PASS
+Root_ctrl_1	trimmed	Root_ctrl_1_SE.trimmed.fastq.gz	Per sequence GC content	PASS
+Root_ctrl_1	trimmed	Root_ctrl_1_SE.trimmed.fastq.gz	Per base N content	PASS
+Root_ctrl_1	trimmed	Root_ctrl_1_SE.trimmed.fastq.gz	Sequence Length Distribution	WARN
+Root_ctrl_1	trimmed	Root_ctrl_1_SE.trimmed.fastq.gz	Sequence Duplication Levels	PASS
+Root_ctrl_1	trimmed	Root_ctrl_1_SE.trimmed.fastq.gz	Overrepresented sequences	PASS
+Root_ctrl_1	trimmed	Root_ctrl_1_SE.trimmed.fastq.gz	Adapter Content	PASS

@@ -1,0 +1,4 @@
+# Python dependencies (the pipeline otherwise uses only the standard library)
+pyyaml>=6.0
+multiqc>=1.20   # optional here if MultiQC is installed via conda
+pytest>=7       # tests only

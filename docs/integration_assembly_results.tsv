@@ -1,0 +1,11 @@
+check	result	detail
+--assemble run exits 0	PASS	rc=0
+pre-assembly strandedness = RF (salmon ISR) for the dUTP-like library	PASS	{'Ctrl_1': ('ISR', '1.0'), 'Heat_1': ('ISR', '1.0')}
+Trinity ran with --SS_lib_type RF	PASS	RF
+TrinityStats parsed	PASS	40 transcripts, 40 genes, N50 1673
+bowtie2 back-mapping > 90% for both samples	PASS	[('Ctrl_1', 100.0), ('Heat_1', 100.0)]
+post-assembly salmon libtype ISR on the stranded assembly	PASS	{'Ctrl_1': 'ISR', 'Heat_1': 'ISR'}
+salmon count matrices written for both samples	PASS	['Name', 'Ctrl_1', 'Heat_1']
+Trinity_Input rescan skipped for hard links	PASS	
+--resume reuses the Trinity assembly when inputs are unchanged	PASS	
+Nanopore run rejected at assay_check before any download	PASS	platform OXFORD_NANOPORE produces long reads; this pipeline handles short-read RNA-seq only

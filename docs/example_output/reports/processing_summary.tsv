@@ -1,0 +1,4 @@
+Sample	Accession	Library_type	Status	Failed_stage	Message	Started	Finished	stage_download	stage_extract	stage_raw_validation	stage_raw_fastqc	stage_trimming	stage_trimmed_validation	stage_trimmed_fastqc	stage_statistics	stage_trinity_prep	stage_cleanup
+Leaf_ctrl_1	SRR9000001	PAIRED	SUCCESS			2026-12-21T16:00:21+00:00	2026-12-21T16:00:37+00:00	done	done	done	done	done	done	done	done	done	done
+Leaf_heat_1	SRR9000002	PAIRED	SUCCESS			2026-12-21T16:00:37+00:00	2026-12-21T16:00:55+00:00	done	done	done	done	done	done	done	done	done	done
+Root_ctrl_1	SRR9000003	SINGLE	SUCCESS			2026-12-21T16:00:55+00:00	2026-12-21T16:01:04+00:00	done	done	done	done	done	done	done	done	done	done

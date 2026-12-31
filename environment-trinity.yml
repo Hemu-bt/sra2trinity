@@ -1,0 +1,8 @@
+name: sra2trinity-trinity
+# Trinity (+ its bowtie2, jellyfish, salmon, samtools), used by --assemble in --assay rnaseq.
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - trinity>=2.15
+  - bowtie2

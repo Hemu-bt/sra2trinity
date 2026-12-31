@@ -1,0 +1,18 @@
+name: sra2trinity
+# Main environment: download, validation, QC, trimming and salmon (strandedness / quantification).
+# Trinity and bowtie2 go in their own environment (environment-trinity.yml).
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python>=3.10
+  - pyyaml>=6
+  - pytest
+  - sra-tools>=3.0        # prefetch, fasterq-dump, vdb-validate (+ latf-load/kar used by the tests)
+  - fastqc>=0.12
+  - multiqc>=1.20
+  - trimmomatic>=0.39     # includes adapters/ (TruSeq3-PE-2.fa, NexteraPE-PE.fa, ...)
+  - openjdk>=11
+  - pigz
+  - seqkit>=2.5           # optional fast validation engine
+  - salmon>=1.10          # strandedness check and post-assembly quantification

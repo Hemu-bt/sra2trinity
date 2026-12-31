@@ -1,0 +1,16 @@
+tool	path	version	required	status
+python	<conda_env>/bin/python	3.14.11	yes	OK
+pyyaml		6.0.5	yes	OK
+prefetch	<pipeline>/tests/fake_prefetch.sh	prefetch : 3.4.1 (fake test shim)	yes	OK
+vdb_validate	<conda_env>/bin/vdb-validate	vdb-validate 3.4.1	yes	OK
+fasterq_dump	<conda_env>/bin/fasterq-dump	fasterq-dump 3.4.1	yes	OK
+fastqc	<conda_env>/bin/fastqc	FastQC v0.13.0	yes	OK
+multiqc	<conda_env>/bin/multiqc	multiqc, version 1.35	yes	OK
+trimmomatic	<conda_env>/bin/trimmomatic	0.42+70cbe99	yes	OK
+java	<conda_env>/bin/java	openjdk version "27.0.1.1-condaforge" 2026-11-17	no (only for trimmomatic jar)	OK
+pigz	<conda_env>/bin/pigz	pigz 2.8	no	OK
+gzip	/usr/bin/gzip	gzip 1.12	yes	OK
+cat	/usr/bin/cat		yes	OK
+sort	/usr/bin/sort		yes	OK
+head	/usr/bin/head		yes	OK
+df	/usr/bin/df		yes	OK

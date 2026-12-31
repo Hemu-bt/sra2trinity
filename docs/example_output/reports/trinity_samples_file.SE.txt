@@ -1,0 +1,1 @@
+control	Root_ctrl_1	Project_RNAseq/Trinity_Input/Root_ctrl_1_SE.trimmed.fastq.gz

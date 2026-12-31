@@ -1,0 +1,179 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software, please cite it using the metadata below, and also cite
+  the tools it runs (listed under "references").
+title: >-
+  sra2trinity: a validated, resumable pipeline from NCBI SRA accessions
+  to Trinity-ready RNA-seq reads
+type: software
+version: 1.0.0
+
+abstract: >-
+  sra2trinity is a resumable Python 3 pipeline for Ubuntu Linux that turns NCBI Sequence
+  Read Archive (SRA) run accessions into quality-controlled, validated RNA-seq reads ready
+  for de novo transcriptome assembly with Trinity. It downloads runs with prefetch, checks
+  them with vdb-validate, extracts them with fasterq-dump, validates FASTQ structure and
+  R1/R2 pairing record by record, runs FastQC and MultiQC, trims with Trimmomatic with full
+  read accounting, and writes paired-end and single-end reads kept apart, together with a
+  Trinity sample manifest, run metadata, read statistics and logs. Optional stages detect
+  library strandedness with Salmon and run a Trinity assembly with TrinityStats, Bowtie 2
+  back-mapping and Salmon quantification.
+authors:
+  - family-names: Dubey
+    given-names: Himanshu
+    orcid: "https://orcid.org/0000-0002-3439-7718"
+    affiliation: "CSB-Institute for Seri Biotechnological Research, Bengaluru"
+keywords:
+  - RNA-seq
+  - Sequence Read Archive
+  - SRA Toolkit
+  - quality control
+  - read trimming
+  - Trimmomatic
+  - Trinity
+  - de novo transcriptome assembly
+  - reproducible bioinformatics pipeline
+references:
+  - type: article
+    title: "The Sequence Read Archive"
+    authors:
+      - family-names: Leinonen
+        given-names: Rasko
+      - family-names: Sugawara
+        given-names: Hideaki
+      - family-names: Shumway
+        given-names: Martin
+    journal: "Nucleic Acids Research"
+    volume: 39
+    issue: "Database"
+    start: "D19"
+    end: "D21"
+    year: 2011
+    doi: 10.1093/nar/gkq1019
+  - type: software
+    title: "FastQC: a quality control tool for high throughput sequence data"
+    authors:
+      - family-names: Andrews
+        given-names: Simon
+    url: "https://www.bioinformatics.babraham.ac.uk/projects/fastqc/"
+  - type: article
+    title: "MultiQC: summarize analysis results for multiple tools and samples in a single report"
+    authors:
+      - family-names: Ewels
+        given-names: Philip
+      - family-names: Magnusson
+        given-names: Måns
+      - family-names: Lundin
+        given-names: Sverker
+      - family-names: Käller
+        given-names: Max
+    journal: "Bioinformatics"
+    volume: 32
+    issue: "19"
+    start: "3047"
+    end: "3048"
+    year: 2016
+    doi: 10.1093/bioinformatics/btw354
+  - type: article
+    title: "Trimmomatic: a flexible trimmer for Illumina sequence data"
+    authors:
+      - family-names: Bolger
+        given-names: Anthony M.
+      - family-names: Lohse
+        given-names: Marc
+      - family-names: Usadel
+        given-names: Bjoern
+    journal: "Bioinformatics"
+    volume: 30
+    issue: "15"
+    start: "2114"
+    end: "2120"
+    year: 2014
+    doi: 10.1093/bioinformatics/btu170
+  - type: article
+    title: "Full-length transcriptome assembly from RNA-Seq data without a reference genome"
+    authors:
+      - family-names: Grabherr
+        given-names: Manfred G.
+      - family-names: Haas
+        given-names: Brian J.
+      - family-names: Yassour
+        given-names: Moran
+      - name: "et al."
+    journal: "Nature Biotechnology"
+    volume: 29
+    issue: "7"
+    start: "644"
+    end: "652"
+    year: 2011
+    doi: 10.1038/nbt.1883
+  - type: article
+    title: >-
+      De novo transcript sequence reconstruction from RNA-seq using the Trinity platform
+      for reference generation and analysis
+    authors:
+      - family-names: Haas
+        given-names: Brian J.
+      - family-names: Papanicolaou
+        given-names: Alexie
+      - family-names: Yassour
+        given-names: Moran
+      - name: "et al."
+    journal: "Nature Protocols"
+    volume: 8
+    issue: "8"
+    start: "1494"
+    end: "1512"
+    year: 2013
+    doi: 10.1038/nprot.2013.084
+  - type: article
+    title: "Salmon provides fast and bias-aware quantification of transcript expression"
+    authors:
+      - family-names: Patro
+        given-names: Rob
+      - family-names: Duggal
+        given-names: Geet
+      - family-names: Love
+        given-names: Michael I.
+      - family-names: Irizarry
+        given-names: Rafael A.
+      - family-names: Kingsford
+        given-names: Carl
+    journal: "Nature Methods"
+    volume: 14
+    issue: "4"
+    start: "417"
+    end: "419"
+    year: 2017
+    doi: 10.1038/nmeth.4197
+  - type: article
+    title: "Fast gapped-read alignment with Bowtie 2"
+    authors:
+      - family-names: Langmead
+        given-names: Ben
+      - family-names: Salzberg
+        given-names: Steven L.
+    journal: "Nature Methods"
+    volume: 9
+    issue: "4"
+    start: "357"
+    end: "359"
+    year: 2012
+    doi: 10.1038/nmeth.1923
+  - type: article
+    title: "SeqKit: a cross-platform and ultrafast toolkit for FASTA/Q file manipulation"
+    authors:
+      - family-names: Shen
+        given-names: Wei
+      - family-names: Le
+        given-names: Shuai
+      - family-names: Li
+        given-names: Yan
+      - family-names: Hu
+        given-names: Fuquan
+    journal: "PLOS ONE"
+    volume: 11
+    issue: "10"
+    start: "e0163962"
+    year: 2016
+    doi: 10.1371/journal.pone.0163962

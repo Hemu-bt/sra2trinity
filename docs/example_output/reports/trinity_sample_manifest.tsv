@@ -1,0 +1,4 @@
+Sample	Library_type	Left_reads	Right_reads	Single_end_reads	Status	Accession	Condition	Replicate
+Leaf_ctrl_1	PAIRED	Project_RNAseq/Trinity_Input/Leaf_ctrl_1_R1.paired.fastq.gz	Project_RNAseq/Trinity_Input/Leaf_ctrl_1_R2.paired.fastq.gz		READY	SRR9000001	control	rep1
+Leaf_heat_1	PAIRED	Project_RNAseq/Trinity_Input/Leaf_heat_1_R1.paired.fastq.gz	Project_RNAseq/Trinity_Input/Leaf_heat_1_R2.paired.fastq.gz		READY	SRR9000002	heat	rep1
+Root_ctrl_1	SINGLE			Project_RNAseq/Trinity_Input/Root_ctrl_1_SE.trimmed.fastq.gz	READY	SRR9000003	control	rep1

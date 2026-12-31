@@ -1,0 +1,133 @@
+# sra2trinity configuration.
+# Every key is optional: missing keys fall back to built-in defaults
+# (sra2trinity/config.py). Command-line --threads/--jobs/--memory override the 'resources' section.
+
+assay: rnaseq              # only rnaseq in this release
+
+tools:
+  # Leave empty to search: PATH -> active conda env -> the Python interpreter's bin dir.
+  # Set absolute paths when tools are not on PATH, e.g. /opt/sratoolkit.3.1.1-ubuntu64/bin/prefetch
+  prefetch: ""
+  fasterq_dump: ""
+  vdb_validate: ""
+  fastqc: ""
+  multiqc: ""
+  trimmomatic: ""        # wrapper executable (bioconda 'trimmomatic')
+  trimmomatic_jar: ""    # OR a jar, run as: java -Xmx.. -jar <jar>
+  java: ""
+  pigz: ""
+  gzip: ""
+  seqkit: ""
+  # RNA-seq extras (Trinity is best kept in its own conda env: give the absolute path here;
+  # the pipeline puts that env's bin/ first on PATH when it runs Trinity)
+  salmon: ""
+  trinity: ""
+  bowtie2: ""
+  bowtie2_build: ""
+
+resources:
+  threads: 8                 # total threads, divided across concurrent jobs
+  jobs: 1                    # samples processed in parallel
+  memory_gb: 16              # total memory budget, divided across jobs
+  max_concurrent_downloads: 2
+
+metadata:
+  fetch_ncbi: true           # NCBI E-utilities runinfo
+  fallback_ena: true         # ENA portal API when NCBI fails
+  email: ""                  # recommended by NCBI
+  api_key: ""                # or export NCBI_API_KEY (raises rate limit)
+  timeout_s: 60
+  retries: 3
+  batch_size: 50
+  layout_conflict: fail      # fail | trust_data   (metadata layout vs. extracted files)
+
+download:
+  retries: 3
+  retry_wait_s: 30           # multiplied by the attempt number
+  max_size: 200G             # prefetch --max-size
+  prefetch_extra_args: []
+  validate: true             # vdb-validate every download; corrupt files are removed and re-fetched
+
+extraction:
+  split_mode: split-files    # split-files | split-3 (split-3 puts unmated reads in a separate file)
+  skip_technical: true
+  fasterq_mem: ""            # e.g. 2G
+  extra_args: []
+  compression_level: 6
+
+disk:
+  check: true
+  min_free_gb: 20
+  extract_multiplier: 10     # required space for extraction ~= SRA size x this
+
+headers:
+  # preserve           : Trinity_Input gets the Trimmomatic outputs untouched (pairing verified).
+  # append_mate_suffix : Trinity_Input gets copies named '@<baseID>/1' / '@<baseID>/2', written only
+  #                      after every pair's base ID is confirmed identical. Raw/trimmed files untouched.
+  trinity_header_mode: preserve
+  keep_comment: false
+
+fastqc:
+  memory_mb: 512             # FastQC >= 0.12 --memory (per thread)
+  extra_args: []
+
+multiqc:
+  config: ""                 # default: config/multiqc_config.yaml
+  extra_args: []
+
+trimmomatic:
+  phred: 33
+  java_mem: ""               # e.g. 4G; default 75% of memory_gb/jobs
+  adapters: auto             # auto | /path/to/adapters.fa
+  adapter_dir: ""            # folder with TruSeq3-PE-2.fa etc.; auto-detected from the installation
+  adapter_pe: TruSeq3-PE-2.fa
+  adapter_se: TruSeq3-SE.fa
+  adapter_nextera_pe: NexteraPE-PE.fa
+  adapter_mgi_pe: MGI-PE.fa  # <pipeline>/adapters/, used automatically for BGISEQ/DNBSEQ/MGISEQ runs
+  adapter_mgi_se: MGI-SE.fa
+  auto_detect_nextera: true  # pick Nextera adapters when raw FastQC shows Nextera > Illumina Universal
+  illuminaclip:
+    seed_mismatches: 2
+    palindrome_clip_threshold: 30
+    simple_clip_threshold: 10
+    min_adapter_length: 2
+    keep_both_reads: true    # keep R2 after palindrome clipping (recommended for Trinity)
+  leading: 3
+  trailing: 3
+  slidingwindow:
+    window_size: 4
+    required_quality: 15
+  minlen: 36
+  extra_steps: []            # e.g. ["HEADCROP:10"] (inserted before MINLEN)
+
+validation:
+  engine: auto               # auto (= python full scan) | python | seqkit (fast, for very large runs)
+  pairing_check: full        # full | sample
+  pairing_sample_n: 1000000
+  fail_on_fastqc_fail: false # FastQC FAIL flags are always reported; true makes them fatal
+
+platform:
+  mismatch: fail             # run from a long-read platform (Nanopore/PacBio): not supported
+  strategy_mismatch: warn    # LibraryStrategy/Source is not RNA-seq (e.g. WGS)
+
+rnaseq:
+  reference_transcripts: ""  # optional FASTA (related species OK) -> strandedness before assembly
+  strandedness_reads: 500000
+  assemble: false            # or --assemble
+  ss_lib_type: auto          # auto (from strandedness) | none | RF | FR | R | F
+  trinity_extra_args: []     # e.g. ["--min_kmer_cov", "2"]
+  backmap_reads: 2000000     # pairs per sample for the bowtie2 back-mapping rate
+  min_backmap_pct: 70
+
+trinity_input:
+  link_mode: hardlink        # hardlink (falls back to copy) | symlink | copy
+  include_unpaired: false    # true: also place unpaired reads in Trinity_Input/unpaired/ (never merged)
+
+cleanup:
+  remove_temp: true                    # only after the sample passes all validation
+  remove_sra_after_extraction: false   # or use --remove-sra
+  remove_uncompressed: true
+
+checksums:
+  sra: true
+  raw_fastq: true

@@ -1,0 +1,61 @@
+check	result	detail
+incompatible options (--resume --force) rejected	PASS	
+--check-deps succeeds	PASS	All dependencies found.
+--dry-run exits 0 and runs nothing	PASS	
+full run exits 1 (one unresolvable + one invalid accession)	PASS	rc=1, 34s
+Leaf_ctrl_1 SUCCESS	PASS	
+Leaf_heat_1 SUCCESS	PASS	
+Root_ctrl_1 SUCCESS	PASS	
+SRR9999999 failed at download (accession not resolvable)	PASS	SRR9999999: accession could not be resolved by NCBI (prefetch exit 3: Sat Dec 26 11:43:31 UTC 2026 prefetch.3.4.1 err: i
+invalid accession reported	PASS	
+duplicate accession reported once	PASS	
+corrupted download caught by vdb-validate and re-fetched	PASS	prefetch calls=2
+interrupted download retried	PASS	prefetch calls=2
+vdb-validate failure logged	PASS	
+layout PAIRED detected for SRR9000001	PASS	
+layout SINGLE detected for SRR9000003	PASS	
+raw files named by sample	PASS	
+raw fasterq-dump headers kept unmodified and identical in R1/R2	PASS	@SRR9000001.1 SRR9000001.1 length=100
+raw reads = 2 x pairs	PASS	
+PE read accounting closes	PASS	
+Trimmomatic summary pairs == counted pairs	PASS	
+SE read accounting closes	PASS	
+adapters/low quality removed (some reads trimmed)	PASS	
+orphans and dropped pairs produced and counted separately	PASS	pairs kept 17864, unpaired R1 747, R2 725, dropped pairs 664
+trimmed R1/R2 paired files ID-matched record by record	PASS	
+Trinity_Input contains only final clean reads	PASS	
+manifest PE row	PASS	
+manifest SE row	PASS	
+Trinity samples files keep PE and SE apart	PASS	
+output exists: QC/Raw/MultiQC/multiqc_raw.html	PASS	
+output exists: QC/Trimmed/MultiQC/multiqc_trimmed.html	PASS	
+output exists: QC/Raw/FastQC/Leaf_ctrl_1/Leaf_ctrl_1_R1_fastqc.html	PASS	
+output exists: QC/Raw/FastQC/Leaf_ctrl_1/Leaf_ctrl_1_R2_fastqc.zip	PASS	
+output exists: QC/Trimmed/FastQC/Leaf_ctrl_1/Leaf_ctrl_1_R1.paired_fastqc.html	PASS	
+output exists: QC/Trimmed/FastQC/Leaf_ctrl_1/Leaf_ctrl_1_R1.unpaired_fastqc.zip	PASS	
+output exists: fastq/trimmed/unpaired/Leaf_ctrl_1_R2.unpaired.fastq.gz	PASS	
+output exists: reports/sample_metadata.tsv	PASS	
+output exists: reports/qc_raw_vs_trimmed.tsv	PASS	
+output exists: reports/fastqc_module_status.tsv	PASS	
+output exists: reports/software_versions.tsv	PASS	
+output exists: reports/run_info.json	PASS	
+output exists: reports/read_length_distribution.tsv	PASS	
+output exists: logs/pipeline_master.log	PASS	
+output exists: logs/samples/Root_ctrl_1.log	PASS	
+trimmed MultiQC parsed Trimmomatic logs	PASS	fastqc_adapter_content_plot.txt,multiqc_software_versions.txt,fastqc_per_sequence_gc_content_plot_Counts.txt,multiqc_data.json,fastqc_sequence_length_distribution_plot.txt,multiqc_sra2trinity_read_sta
+temp cleaned after success	PASS	
+SRA files kept by default	PASS	
+--resume: no re-download of completed accessions	PASS	new prefetch calls=1 (only the previously failed SRR9999999)
+--resume: completed stages skipped	PASS	4.6s
+--resume: outputs untouched	PASS	
+--resume re-runs a stage whose outputs vanished	PASS	
+re-run without --resume reuses download, re-runs processing	PASS	
+truncated raw FASTQ detected and re-extracted from SRA	PASS	
+corrupted gzip -> FAILED at raw_validation	PASS	raw FASTQ validation failed: /home/claude/rel_it/Project_RNAseq/fastq/raw/Leaf_heat_1_R2.fastq.gz: record #10014 separat
+failed sample not READY in manifest	PASS	
+--force recovers the corrupted sample (re-download + re-extract)	PASS	
+mis-paired R1/R2 detected (2 swapped records)	PASS	raw FASTQ validation failed: 2 of 20,000 checked pairs have different R1/R2 read IDs (first: pair #101: @SRR9000001.101 101 length=100 | @SR
+append_mate_suffix writes validated /1 and /2 headers in Trinity_Input only	PASS	@SRR9000001.1/1 / @SRR9000001.1/2
+metadata/data layout conflict is a critical failure	PASS	Library layout conflict: metadata says SINGLE but extracted data is PAIRED (set metadata.layout_conf
+--remove-sra deletes the SRA only after success	PASS	
+lost raw FASTQ with no SRA left -> re-downloaded and re-extracted	PASS	

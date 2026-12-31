@@ -1,0 +1,5 @@
+# One run accession per line. Lines starting with '#' are ignored.
+# Replace these examples with your own runs.
+SRR1234567
+SRR1234568
+SRR1234569

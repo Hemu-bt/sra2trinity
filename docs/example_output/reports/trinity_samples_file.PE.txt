@@ -1,0 +1,2 @@
+control	Leaf_ctrl_1	Project_RNAseq/Trinity_Input/Leaf_ctrl_1_R1.paired.fastq.gz	Project_RNAseq/Trinity_Input/Leaf_ctrl_1_R2.paired.fastq.gz
+heat	Leaf_heat_1	Project_RNAseq/Trinity_Input/Leaf_heat_1_R1.paired.fastq.gz	Project_RNAseq/Trinity_Input/Leaf_heat_1_R2.paired.fastq.gz
