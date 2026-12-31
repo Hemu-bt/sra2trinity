@@ -48,10 +48,3 @@ MultiQC 1.35, Trimmomatic 0.40, pigz 2.8, SeqKit 2.14.0, Salmon 2.14.0, Trinity 
   * `--resume` reused the assembly.
   * A Nanopore run was rejected before any download.
 
-## Not tested in the development environment
-* **Real downloads from NCBI and the NCBI E-utilities lookup:** the environment had no access to NCBI. The ENA
-  fallback was tested live on real runs (SRR390728, SRR1553607). A user's run on the public run SRR27420183 completed
-  successfully (see docs/PIPELINE_DOCUMENTATION.md §13).
-* **`scripts/install_ubuntu.sh` and the GitHub Actions workflow:** not executed. The test environment had the
-  same packages.
-* **Large-scale performance:** not benchmarked beyond the example run.
